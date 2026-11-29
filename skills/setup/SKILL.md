@@ -64,4 +64,4 @@ Tell the human, in 4 lines:
 1. What was installed (`doctor` all PASS), and where the folder is.
 2. Next step: `campaign-finder`.
 3. New accounts: days 1-2 set up the profile and engage, no posts. First posts from the phone app.
-4. They approve every clip and post it themselves. Nothing is uploaded automatically.
+4. They approve every clip and post it themselves. Nothing is uploaded automatically. Later, `post` can schedule YouTube and Instagram in their own browser profile if they opt in. `next` says what to do next.

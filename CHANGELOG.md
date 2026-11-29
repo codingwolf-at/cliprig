@@ -7,6 +7,11 @@ All notable changes to Cliprig are listed here. The format follows [Keep a Chang
 ### Added
 
 - `next`: `scripts/next.py` reads the page folder and prints the next jobs, most urgent first: ready clips with the slot each should take, slots with nothing ready, 12/24/72h reads that are due, scheduled posts to check, stale `campaigns.md`, and clips to cut to keep the reserve full. The skill does the top item, then runs it again. Slots and reserve come from a new `Slots:` line in `playbook.md` (daily 19:00 and 3 in reserve when it's missing).
+- `post`: gets one yes for the batch, then either hands over an approval table (the default) or, on a page with a `Browser posting:` line in `CLAUDE.md`, fills in and schedules YouTube Shorts and Instagram Reels in the user's own browser profile through Claude in Chrome while the user picks the files. Campaign clips go out right away so their link can be submitted within 30 minutes. Each clip's `status.md` records `scheduled`, `live` or `skipped` per platform.
+
+### Changed
+
+- The "never upload" rule is now "nothing goes out without your yes": by default you still post, and browser posting is opt-in per page. `outbox/` (where `post` stages files) is git-ignored in new pages.
 
 ## [0.4.0] - 2026-11-26
 

@@ -33,4 +33,4 @@ The script can't judge these. Check each and list it:
 
 PASS or FAIL per check in a short list. On a FAIL, fix the cause (re-cut with `clip-cutter`, fix the caption, trim) and re-run. Don't argue with a failed check.
 
-Only after everything passes, show the human the clip, the caption, the credit and the ad disclosure, and wait for "yes". The human posts it. Never upload anything.
+Only after everything passes, show the human the clip, the caption, the credit and the ad disclosure, and wait for "yes". Posting goes through `post`, never anywhere else.

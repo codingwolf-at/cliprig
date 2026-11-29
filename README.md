@@ -6,7 +6,7 @@
   <a href="https://github.com/codingwolf-at/cliprig/actions/workflows/test.yml"><img alt="tests" src="https://github.com/codingwolf-at/cliprig/actions/workflows/test.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ffd60a?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-6f5fb0?style=flat-square">
-  <img alt="16 skills" src="https://img.shields.io/badge/skills-16-6f5fb0?style=flat-square">
+  <img alt="17 skills" src="https://img.shields.io/badge/skills-17-6f5fb0?style=flat-square">
   <img alt="Python 3.10 to 3.12" src="https://img.shields.io/badge/python-3.10%E2%80%933.12-3776ab?style=flat-square">
   <img alt="No API keys" src="https://img.shields.io/badge/API%20keys-none-2ea44f?style=flat-square">
 </p>
@@ -120,7 +120,7 @@ Clipping pays per 1,000 views, but most of the job is grunt work: scrubbing two-
 | Cost | Free and open source. You only need your Claude plan | Usually a subscription or per-minute credits |
 | Rights | Won't cut without saved proof of permission, and checks every clip for music | Usually left to you |
 | Campaign rules | Reads each campaign's brief and checks the clip against it before posting | Usually not built in |
-| Posting | Never posts. You approve every clip | Often posts or schedules for you |
+| Posting | Never posts without your yes. You approve every clip, then post it, or let `post` schedule it in your own browser | Often posts or schedules for you |
 | Learning | Logs your real views and tells you what works on your page | Often an AI "virality" score before posting |
 | Setup | One-time install of Python, ffmpeg and a speech model | Nothing to install |
 | Editing | Captions, hook box and three layouts | Usually a visual editor with templates and effects |
@@ -202,6 +202,7 @@ Each step is a skill Claude runs for you. `playbook` chains them into a daily ro
 | `setup` | Installs the tools, asks 4 questions, builds your page folder |
 | `playbook` | Your day: the 7-day kickoff, then find, check, cut, approve, log, engage and report |
 | `next` | Prints the page's next jobs, most urgent first (clips to post, reads due, slots with nothing ready, campaigns to refresh), and does the top one |
+| `post` | One yes for the batch, then hands you an approval table, or fills in and schedules YouTube and Instagram in your own browser profile while you pick the files. Records every post |
 | `learning-loop` | Logs every post, fills 12/24/72-hour reads, daily and weekly reviews with medians by pillar, platform, format, hour and test |
 | `doctor` | Checks and repairs your setup: Python, packages, yt-dlp age, ffmpeg captions, speech model, page files, cookies, self-tests |
 
@@ -209,7 +210,7 @@ Each step is a skill Claude runs for you. `playbook` chains them into a daily ro
 
 These are built into the skills, not left to good intentions:
 
-- **You post, it never does.** Every clip waits for your "yes". Nothing is uploaded automatically.
+- **Nothing goes out without your yes.** Every batch waits for your "yes". By default you post. If you opt in, `post` fills in and schedules YouTube and Instagram in your own browser profile, and you pick each file.
 - **Permission first.** Only joined campaigns, campaign-supplied footage, creators who allow clipping in writing, or plain CC BY. The proof is saved with the source. "Fair use" doesn't count.
 - **No audible music.** Every segment gets a music check: sound in the gaps between speech, and words only an unfiltered transcription hears (often lyrics).
 - **No borrowed footage.** Before posting, Claude looks at one frame per shot for film, TV or other creators' footage cut into the source, and leaves it out.
@@ -234,7 +235,7 @@ Every network call Cliprig makes, and nothing else:
 | Setup | PyPI, Homebrew, winget or apt | Installing the tools |
 | Working with Claude | Anthropic | What Claude reads in the session, like your page files, transcripts and the frames it looks at, as in any Claude Code session |
 
-The video and audio files themselves are never sent anywhere: transcription and cutting run on your machine. Cliprig has no server and no telemetry, and it never uploads to social platforms.
+The video and audio files themselves are never sent anywhere: transcription and cutting run on your machine. Cliprig has no server and no telemetry. It uploads only if you opt in to browser posting, and then only through your own browser, to your own accounts, after your yes.
 
 ## Your page folder
 

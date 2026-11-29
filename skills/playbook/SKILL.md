@@ -31,7 +31,7 @@ description: Run the clip page's day, from the 7-day kickoff to the normal daily
 2. `source-check` (permission), `moment-finder`, `source-check` (music) on each pick.
 3. `hook-writer`, `clip-cutter`, `rule-check`.
 
-**Approve:** ONE message to the human with every post: file path, platform, hook, exact caption with credit, campaign, suggested time. They reply "yes" and post or schedule it themselves. Never upload anything.
+**Approve and post:** `post`. ONE message to the human with every post: file path, platform, hook, exact caption with credit, campaign, slot. Nothing goes out without their "yes". `post` schedules it in their browser if the page opted in; otherwise they post it themselves.
 
 **After posting:** `learning-loop` logs it. Remind the human to submit campaign posts within 30 minutes.
 
