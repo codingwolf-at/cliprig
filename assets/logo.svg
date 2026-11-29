@@ -1,0 +1,7 @@
+<!-- Source for logo.png (the banner mark, heavier so it holds up small). Render:
+     rsvg-convert -w 512 -h 512 assets/logo.svg -o assets/logo.png -->
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#09090b"/>
+  <rect x="153" y="87" width="206" height="338" rx="48" fill="none" stroke="#fafafa" stroke-width="22"/>
+  <rect x="197" y="329" width="118" height="34" rx="17" fill="#ffd60a"/>
+</svg>
