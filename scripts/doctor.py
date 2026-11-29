@@ -10,7 +10,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 
 HERE = Path(__file__).parent
-SELF_TESTS = ["music_check", "moments", "cut", "check", "review", "trends", "translate", "questions"]
+SELF_TESTS = ["music_check", "moments", "cut", "check", "review", "next", "trends", "translate", "questions"]
 PAGE_FILES = ["CLAUDE.md", "playbook.md", "campaigns.md", "scoreboard.csv", "yt-dlp.conf", ".gitignore"]
 PY = f'"{Path(sys.executable).as_posix()}"'  # the interpreter running this, right on every OS
 # venvs made with uv have no pip

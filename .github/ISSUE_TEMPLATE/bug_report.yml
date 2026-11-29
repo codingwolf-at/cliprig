@@ -26,6 +26,7 @@ body:
         - source-check
         - rule-check
         - playbook
+        - next
         - learning-loop
         - Not sure
     validations:

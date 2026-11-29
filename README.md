@@ -6,7 +6,7 @@
   <a href="https://github.com/codingwolf-at/cliprig/actions/workflows/test.yml"><img alt="tests" src="https://github.com/codingwolf-at/cliprig/actions/workflows/test.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/license-MIT-ffd60a?style=flat-square"></a>
   <img alt="Claude Code plugin" src="https://img.shields.io/badge/Claude%20Code-plugin-6f5fb0?style=flat-square">
-  <img alt="15 skills" src="https://img.shields.io/badge/skills-15-6f5fb0?style=flat-square">
+  <img alt="16 skills" src="https://img.shields.io/badge/skills-16-6f5fb0?style=flat-square">
   <img alt="Python 3.10 to 3.12" src="https://img.shields.io/badge/python-3.10%E2%80%933.12-3776ab?style=flat-square">
   <img alt="No API keys" src="https://img.shields.io/badge/API%20keys-none-2ea44f?style=flat-square">
 </p>
@@ -201,6 +201,7 @@ Each step is a skill Claude runs for you. `playbook` chains them into a daily ro
 |---|---|
 | `setup` | Installs the tools, asks 4 questions, builds your page folder |
 | `playbook` | Your day: the 7-day kickoff, then find, check, cut, approve, log, engage and report |
+| `next` | Prints the page's next jobs, most urgent first (clips to post, reads due, slots with nothing ready, campaigns to refresh), and does the top one |
 | `learning-loop` | Logs every post, fills 12/24/72-hour reads, daily and weekly reviews with medians by pillar, platform, format, hour and test |
 | `doctor` | Checks and repairs your setup: Python, packages, yt-dlp age, ffmpeg captions, speech model, page files, cookies, self-tests |
 

@@ -14,6 +14,7 @@ Skip: [NICHE-SPECIFIC SKIPS], finance and trading advice, crypto, gambling, medi
 
 ## 3. Posting mix (start here, adjust from data)
 - Per platform ([PLATFORMS]): 1-2 a day.
+- Slots: daily 12:00 19:00. Reserve: 4.
 - The same clip may go to each platform once. Never re-upload the same clip to the same account.
 - Quality beats volume. Skip a slot rather than post a weak clip.
 - Times ([TIME ZONE]): test two windows against each other, for example the target audience's evening vs your evening. Log every post time.

@@ -4,6 +4,10 @@ All notable changes to Cliprig are listed here. The format follows [Keep a Chang
 
 ## [Unreleased]
 
+### Added
+
+- `next`: `scripts/next.py` reads the page folder and prints the next jobs, most urgent first: ready clips with the slot each should take, slots with nothing ready, 12/24/72h reads that are due, scheduled posts to check, stale `campaigns.md`, and clips to cut to keep the reserve full. The skill does the top item, then runs it again. Slots and reserve come from a new `Slots:` line in `playbook.md` (daily 19:00 and 3 in reserve when it's missing).
+
 ## [0.4.0] - 2026-11-26
 
 In wide two-person shots the crop follows whoever is talking, captions can be masked in any language, questions-to-posts can use Reddit's official API, and fixes for sentence edges and Windows setup.
