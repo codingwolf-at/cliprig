@@ -18,13 +18,13 @@ jobs:
     steps:
       - name: Needs the API key secret
         run: test -n "$ANTHROPIC_API_KEY" || { echo "Add an ANTHROPIC_API_KEY repository secret first"; exit 1; }
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           path: cliprig
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - name: Install Claude Code and ffmpeg
@@ -94,7 +94,7 @@ jobs:
                   if e.get("type") == "result":
                       print(f"\n**Result** (cost ${e.get('total_cost_usd', 0):.2f}):\n\n{e.get('result', '')}\n")
           EOF
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always()
         with:
           name: windows-skills-run
